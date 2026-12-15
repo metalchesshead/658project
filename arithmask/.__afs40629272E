@@ -1,0 +1,85 @@
+*Custom Compiler Version Y-2026.03-SP2
+*Sat Dec 12 13:14:51 2026
+.option search='/afs/cad/linux/synopsys/PDKs/SAED90nm_PDK_10222017/SAED_PDK_90'
+.option search='/afs/cad/linux/synopsys/PDKs/SAED90nm_PDK_10222017/hspice'
+.option search='/afs/cad.njit.edu/linux/synopsys/PDKs/SAED90nm_PDK_10222017'
+
+
+.option PARHIER = LOCAL
+.option PORT_VOLTAGE_SCALE_TO_2X = 1
+.option RUNLVL = 3
+.option S_ELEM_CACHE_DIR = "/afs/cad.njit.edu/u/e/p/epk6/.synopsys_custom/sparam_dir"
+.option PVA_OUTPUT_DIR = "/afs/cad.njit.edu/u/e/p/epk6/.synopsys_custom/pva_dir"
+
+.option WDF=1
+.temp 25
+*.lib 'hspice/SAED90nm.lib' cap
+.lib 'hspice/SAED90nm.lib' TT_12
+
+.global gnd!
+
+v_gnd gnd! 0 dc=0
+v_gnd1 gnd_1 0 dc=0
+
+********************************************************************************
+* Library          : 658projectthing
+* Cell             : domAnd
+* View             : schematic
+* View Search List : hspice hspiceD cmos.sch cmos_sch schematic veriloga
+* View Stop List   : hspice hspiceD veriloga
+********************************************************************************
+.subckt domand a b gnd_1 vdd
+m8 y net7 gnd_1 net22 n12 w=0.12u l=0.1u nf=1.0 m=1
+m2 net3 a gnd_1 gnd_1 n12 w=0.63u l=0.1u nf=1.0 m=1
+m0 net7 b net3 net3 n12 w=0.63u l=0.1u nf=1.0 m=1
+m7 y net7 net18 net18 p12 w=0.46u l=0.1u nf=1.0 m=1
+m1 net7 a vdd vdd p12 w=0.21u l=0.1u nf=1 m=1
+.ends domand
+
+********************************************************************************
+* Library          : 658projectthing
+* Cell             : DomOR
+* View             : schematic
+* View Search List : hspice hspiceD cmos.sch cmos_sch schematic veriloga
+* View Stop List   : hspice hspiceD veriloga
+********************************************************************************
+.subckt domor a b y gnd_1 vdd
+m12 y net30 gnd_1 net28 n12 w=0.42u l=0.1u nf=1.0 m=1
+m2 net18 a gnd_1 net10 n12 w=0.42u l=0.1u nf=1.0 m=1
+m1 net18 b gnd_1 net6 n12 w=0.42u l=0.1u nf=1.0 m=1
+m11 y net30 vdd net24 p12 w=0.21u l=0.1u nf=1 m=1
+m3 net30 a vdd net14 p12 w=0.21u l=0.1u nf=1 m=1
+m9 net18 a net30 net20 p12 w=0.21u l=0.1u nf=1 m=1
+.ends domor
+
+********************************************************************************
+* Library          : 658projectthing
+* Cell             : thermometer
+* View             : schematic
+* View Search List : hspice hspiceD cmos.sch cmos_sch schematic veriloga
+* View Stop List   : hspice hspiceD veriloga
+********************************************************************************
+.subckt thermometer m1 m2 m3 gnd_1 vdd
+xi0 s2 s1 gnd_1 vdd domand
+xi1 s2 s1 m3 gnd_1 vdd domor
+.ends thermometer
+
+********************************************************************************
+* Library          : 658projectthing
+* Cell             : arithmask
+* View             : schematic
+* View Search List : hspice hspiceD cmos.sch cmos_sch schematic veriloga
+* View Stop List   : hspice hspiceD veriloga
+********************************************************************************
+
+.subckt arithmask gnd_1
+xi0 net1 net2 net3 gnd_1 net11 thermometer
+v8 net13 gnd_1 dc=0 pulse ( 0 1 0 0.1 0.1 5n 10n )
+v1 net9 gnd_1 dc=0 pulse ( 0 1 0 0.1 0.1 5n 10n )
+v2 net11 gnd_1 dc=1
+.ends arithmask
+
+x_tb gnd_1 arithmask
+
+.tran 10n 100n start=0
+
