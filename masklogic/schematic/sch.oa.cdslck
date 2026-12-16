@@ -6,11 +6,11 @@
 LockStakeVersion               1.1
 LoginName                      epk6
 HostName                       osl7.resource.campus.njit.edu
-ProcessIdentifier              98036
-ProcessCreationTime_UTC        1797285176
-ProcessCreationTime_Readable   Mon 14 Dec 2026 04:52:56 PM EST EST
+ProcessIdentifier              125031
+ProcessCreationTime_UTC        1797452181
+ProcessCreationTime_Readable   Wed 16 Dec 2026 03:16:21 PM EST EST
 AppIdentifier                  OA File System Design Manager
 OSType                         unix
 ReasonForPlacingEditLock       OpenAccess edit lock
-FilePathUsedToEditLock         /afs/cad.njit.edu/u/e/p/epk6/658projectthing/masklogic/schematic/sch.oa.cdslck
-TimeEditLocked                 Mon 14 Dec 2026 06:19:07 PM EST EST
+FilePathUsedToEditLock         /afs/cad.njit.edu/u/e/p/epk6/658projectthing/masklogic/schematic/sch.oa.cdslck.dirlck
+TimeEditLocked                 Wed 16 Dec 2026 03:17:19 PM EST EST
