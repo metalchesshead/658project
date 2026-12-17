@@ -557,4 +557,7 @@ xi67 gnd_1 net420 s0 gnd_1 vdd net208 clockthingy
 x_tb gnd_1 s0 vdd arithmask
 
 .tran 10n 100n start=0
-
+.PRINT TRAN P(x_tb.xi103) POWER
+.PRINT TRAN P(x_tb.xi120) POWER
+.PRINT TRAN P(x_tb.xi67) POWER
+.PRINT TRAN P(x_tb.xi12) POWER
