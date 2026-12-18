@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!--Created by Custom Compiler (TM), build , on Mon Dec 14 17:28:35 2026-->
+<file-format version="1.0" name="stateData">
+ <attribute type="giBoolean" name="dcop_splitted" value="0"/>
+ <attribute type="giString" name="description" value=""/>
+ <attribute type="dmCellView" name="design" value="test2/16x16MLtest/schematic"/>
+ <attribute type="giString" name="dspfInfo" value=""/>
+ <attribute type="giBoolean" name="enabled" value="1"/>
+ <attribute type="giBoolean" name="enabledJobClass" value="0"/>
+ <attribute type="giString" name="migratedSimulator" value="PrimeSim"/>
+ <attribute type="giString" name="name" value="PrimeSim_default"/>
+ <attribute type="dmCellView" name="openaccessState" value="test2/16x16MLtest/PrimeSim_default"/>
+ <attribute type="giString" name="simulator" value="HSPICE"/>
+ <comment></comment>
+ <resultsDir>~/simulation</resultsDir>
+ <enableTestbenchHistory>0</enableTestbenchHistory>
+ <maxHistoryPoints>10</maxHistoryPoints>
+ <maxHistoryPointsWithResults>5</maxHistoryPointsWithResults>
+ <integration version="1"/>
+</file-format>

@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      epk6
+HostName                       osl7.resource.campus.njit.edu
+ProcessIdentifier              182427
+ProcessCreationTime_UTC        1794773895
+ProcessCreationTime_Readable   Sun 15 Nov 2026 03:18:15 PM EST EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /afs/cad.njit.edu/u/e/p/epk6/658projectthing/cel1/layout/data.dm.cdslck
+TimeEditLocked                 Sun 15 Nov 2026 03:54:57 PM EST EST

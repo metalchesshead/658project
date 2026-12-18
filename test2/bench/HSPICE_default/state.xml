@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!--Created by Custom Compiler (TM), build , on Fri Dec 11 02:49:29 2026-->
+<file-format name="stateData" version="1.0">
+ <attribute name="dcop_splitted" value="0" type="giBoolean"/>
+ <attribute name="description" value="" type="giString"/>
+ <attribute name="design" value="test2/bench/schematic" type="dmCellView"/>
+ <attribute name="dspfInfo" value="" type="giString"/>
+ <attribute name="enabled" value="1" type="giBoolean"/>
+ <attribute name="enabledJobClass" value="0" type="giBoolean"/>
+ <attribute name="migratedSimulator" value="HSPICE" type="giString"/>
+ <attribute name="name" value="HSPICE_default" type="giString"/>
+ <attribute name="openaccessState" value="test2/bench/HSPICE_default" type="dmCellView"/>
+ <attribute name="simulator" value="HSPICE" type="giString"/>
+ <comment></comment>
+ <resultsDir>~/simulation</resultsDir>
+ <enableTestbenchHistory>0</enableTestbenchHistory>
+ <maxHistoryPoints>10</maxHistoryPoints>
+ <maxHistoryPointsWithResults>5</maxHistoryPointsWithResults>
+ <integration version="1"/>
+</file-format>

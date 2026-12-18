@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      kna8
+HostName                       osl21.resource.campus.njit.edu
+ProcessIdentifier              73748
+ProcessCreationTime_UTC        1795815676
+ProcessCreationTime_Readable   Fri 27 Nov 2026 04:41:16 PM EST EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /afs/cad.njit.edu/u/k/n/kna8/project/test2/xor/layout/data.dm.cdslck
+TimeEditLocked                 Fri 27 Nov 2026 05:28:25 PM EST EST
