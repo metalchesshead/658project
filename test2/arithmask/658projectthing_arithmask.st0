@@ -1,0 +1,49 @@
+****** PrimeSim HSPICE -- W-2024.09-1 linux64 (Oct 09 2024 9276340) ******
+Input File: 658projectthing_arithmask.sp
+lic:
+lic: FLEXlm: SDK_14.2
+lic: USER:   epk6                 HOSTNAME: osl7.resource.campus.njit.edu
+lic: HOSTID: 3e0a30f6             PID:      121052
+lic: Using FLEXlm license file:
+lic: 27020@ust-lms-02.njitdm.campus.njit.edu
+lic: Checkout 1 hspice
+lic: License/Maintenance for hspice will expire on 27-sep-2027/2026.03
+lic: 1(in_use)/50(total) FLOATING license(s) on SERVER 27020@ust-lms-02.njitdm.campus.njit.edu
+lic:
+
+ init: begin read circuit files, cpu clock= 9.37E-02
+       option search = /afs/cad/linux/synopsys/HSPICE/hspice/W-2024.09-
+                         1/hspice/W-2024.09-1/hspice/parts/ad
+       option search = /afs/cad/linux/synopsys/PDKs/SAED90nm_PDK_10222017/SAED_PDK_90
+       option search = /afs/cad/linux/synopsys/PDKs/SAED90nm_PDK_10222017/hspice
+       option search = /afs/cad.njit.edu/linux/synopsys/PDKs/SAED90nm_PDK_10222017
+       option parhier = local
+       option port_voltage_scale_to_2x =     1.00
+       option runlvl =     3.00
+       option s_elem_cache_dir = /afs/cad.njit.edu/u/e/p/epk6/.synopsys_custom/sparam_dir
+       option pva_output_dir = /afs/cad.njit.edu/u/e/p/epk6/.synopsys_custom/pva_dir
+       option wdf =     1.00
+ init: end read circuit files, cpu clock= 9.61E-02 peak memory=     471 mb
+ init: begin check errors, cpu clock= 9.61E-02
+  **warning**  No DC path to ground from node        1:
+ init: end check errors, cpu clock= 1.14E-01 peak memory=     478 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 1.14E-01
+       establish matrix -- done, cpu clock= 1.15E-01 peak memory=     479 mb
+       re-order matrix -- done, cpu clock= 1.45E-01 peak memory=     491 mb
+ init: end setup matrix, cpu clock= 1.86E-01 peak memory=     491 mb
+ dcop: begin dcop, cpu clock= 1.88E-01
+ dcop: end dcop, cpu clock= 4.41E-01 peak memory=     491 mb tot_iter=     135
+ sweep: tran tran0    begin, stop_t=  1.00E-07 #sweeps=  11 cpu clock= 4.45E-01
+ tran: time= 1.0000E-08 tot_iter=     588 conv_iter=     184 cpu clock= 9.76E-01
+ tran: time= 2.0000E-08 tot_iter=    1675 conv_iter=     512 cpu clock= 1.89E+00
+ tran: time= 3.0000E-08 tot_iter=    2662 conv_iter=     812 cpu clock= 2.73E+00
+ tran: time= 4.0037E-08 tot_iter=    3740 conv_iter=    1139 cpu clock= 3.65E+00
+ tran: time= 5.0042E-08 tot_iter=    4753 conv_iter=    1443 cpu clock= 4.50E+00
+ tran: time= 6.0000E-08 tot_iter=    5783 conv_iter=    1758 cpu clock= 5.41E+00
+ tran: time= 7.0000E-08 tot_iter=    6765 conv_iter=    2056 cpu clock= 6.28E+00
+ tran: time= 8.0000E-08 tot_iter=    7822 conv_iter=    2383 cpu clock= 7.17E+00
+ tran: time= 9.0000E-08 tot_iter=    8827 conv_iter=    2688 cpu clock= 8.02E+00
+ tran: time= 1.0000E-07 tot_iter=    9884 conv_iter=    3004 cpu clock= 8.91E+00
+ sweep: tran tran0    end, cpu clock= 8.92E+00 peak memory=     493 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

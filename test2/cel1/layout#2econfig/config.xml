@@ -1,6 +1,6 @@
 <config.xml version="1">
     <top_cell_view>
-        <lib>658projectthing</lib>
+        <lib>test2</lib>
         <cell>cel1</cell>
         <view>schematic</view>
     </top_cell_view>
